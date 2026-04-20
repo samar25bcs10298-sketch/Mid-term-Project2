@@ -1,0 +1,78 @@
+.kpi-card { position: relative; overflow: hidden; cursor: default; }
+.kpi-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-subtle);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.kpi-card:hover::before { opacity: 1; }
+.kpi-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--kpi-color);
+  margin-bottom: 14px;
+}
+.kpi-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 800;
+  margin-top: 6px;
+  letter-spacing: -0.02em;
+}
+
+.dashboard-row {
+  display: flex;
+  gap: 20px;
+}
+
+.card-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.currency-card { }
+.currency-select-wrap { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.currency-btn {
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.currency-btn.active {
+  background: var(--gradient);
+  color: white;
+  border-color: transparent;
+}
+.currency-result {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+.currency-from { font-size: 0.95rem; color: var(--text-secondary); font-weight: 600; }
+.currency-to { font-size: 1.1rem; font-weight: 700; color: var(--green); }
+
+@media (max-width: 900px) {
+  .dashboard-row { flex-direction: column; }
+}

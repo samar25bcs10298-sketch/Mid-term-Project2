@@ -1,0 +1,30 @@
+.budget-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.budget-set-card { }
+.cat-breakdown-list { display: flex; flex-direction: column; gap: 14px; }
+.cat-row { display: grid; grid-template-columns: 130px 1fr 100px; gap: 12px; align-items: center; }
+.cat-label { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; font-weight: 500; }
+.cat-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.cat-bar-wrap { display: flex; align-items: center; gap: 10px; }
+.cat-pct { font-size: 0.8rem; font-weight: 600; min-width: 32px; text-align: right; }
+.cat-amount { font-size: 0.88rem; font-weight: 600; text-align: right; }
+.recurring-list { display: flex; flex-direction: column; gap: 8px; }
+.recurring-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: rgba(99,102,241,0.06);
+  border: 1px solid rgba(99,102,241,0.15);
+  border-radius: var(--radius-sm);
+}
+.recurring-title { flex: 1; font-weight: 500; font-size: 0.9rem; }
+.recurring-amt { font-weight: 700; color: var(--red); }
+.card-section-title { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
+@media (max-width:768px) {
+  .budget-page-grid { grid-template-columns: 1fr; }
+  .cat-row { grid-template-columns: 100px 1fr 80px; }
+}

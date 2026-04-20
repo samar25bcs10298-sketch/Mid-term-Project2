@@ -1,0 +1,8 @@
+.tx-controls { margin-bottom: 4px; }
+.tx-search-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.tx-search-row .searchbar { flex: 1; }
+.tx-list { display: flex; flex-direction: column; gap: 8px; }

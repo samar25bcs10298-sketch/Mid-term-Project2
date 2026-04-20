@@ -1,0 +1,42 @@
+.add-form-card { max-width: 700px; }
+.type-toggle-row { margin-bottom: 24px; }
+.type-toggle {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+.type-btn {
+  flex: 1;
+  padding: 14px;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: var(--transition);
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+}
+.type-btn.active.income {
+  border-color: var(--green);
+  background: var(--green-dim);
+  color: var(--green);
+}
+.type-btn.active.expense {
+  border-color: var(--red);
+  background: var(--red-dim);
+  color: var(--red);
+}
+.add-form { display: flex; flex-direction: column; gap: 18px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  .form-row { grid-template-columns: 1fr; }
+}
